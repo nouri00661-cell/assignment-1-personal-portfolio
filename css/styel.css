@@ -1,0 +1,81 @@
+*{
+    box-sizing: border-box;
+}
+.container{
+width: 80%;
+margin: auto;
+background-color: rgb(244, 245, 220);
+border-radius: 15px;
+height: fit-content;
+}
+.clear-fix{
+    clear: both;
+}
+/* start of section 1 */
+.header{
+    text-align: center;
+    background-color: rgb(194, 204, 146);
+    border-radius: 15px;
+    height: 150px;
+    padding-top: 1px;
+    width: 80%;
+    margin: auto;
+}
+/* end of section 1 */
+
+/* start of section 2 */
+.imgContainer{
+    width: 10%;
+margin: 10px;
+float: left;
+}
+.imgContainer img{
+    width: 100%;
+    border-radius: 100%;
+}
+ .about-Me{
+    margin:20px;
+ }
+/* end of section 2 */
+
+/* Start of section3 */
+.my-skills{
+    margin: 20px;
+    height: 230px;
+}
+.card{
+    text-align: center;
+    background-color: rgba(194, 204, 146, 0.5);
+    margin-left: 50px;
+    border-radius: 15px;
+    float: left;
+}
+/* end of section 3 */
+
+/* start of section 4 */
+.experience{
+     margin: 20px;
+     height: 480px;
+}
+.job{
+    background-color: rgba(194, 204, 146, 0.5);
+    border-left: 5px solid rgb(106, 212, 110);
+    border-radius: 15px;
+    height: 190px;
+}
+/* end of section 4 */
+
+
+/* start of section 5 */
+.contact-me{
+    margin: 20px;
+    height: 130px;
+}
+/* end of section 5 */
+
+/* start of section 6 */
+.all-rights{
+    text-align: center;
+    height: 25px;
+}
+/* end of section 6 */
